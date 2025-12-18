@@ -1,23 +1,24 @@
-# .gitignore
-# Python-specific ignores
+# Node.js/TypeScript
+node_modules/
+dist/
+build/
+*.log
+.env*
+
+# Python
 __pycache__/
 *.pyc
 .venv/
 venv/
-dist/
-*.egg-info/
 
-# Environment variables
-.env
-.env.*
+# Universal
 .DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
 
-# Logs and databases
-*.log
-*.sqlite3
-
-# Test and build artifacts
-.coverage
-.mypy_cache/
-.pytest_cache/
-htmlcov/
+# Docusaurus
+.docusaurus/
+.cache/
